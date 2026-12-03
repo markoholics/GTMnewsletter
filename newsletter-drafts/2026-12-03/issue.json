@@ -1,0 +1,23 @@
+{
+  "name": "PREVIOUSLY IN GTM",
+  "tagline": "A weekly read for founders, GTM leaders and growth marketers.",
+  "byline": "Mohammad H. Rahman",
+  "date_display": "3 Dec 2026",
+  "page_title": "Step Change Test Draft",
+  "title": "The step change test every GTM tool should pass",
+  "standfirst": "A long read on why most AI tools in a go to market stack pass every demo and still never pay for themselves, and the two questions that would have stopped most of them at the door.",
+  "cover_sub": "Why most AI tools pass every demo and still never pay for themselves.",
+  "cover_tags": "Step change / Owner / Window / Kill",
+  "insight": {"label": "By the numbers", "number": "42%", "text": "the cut in Decagon's time to a customer's first proof of value after rebuilding its sales workflows around AI tools.", "source": "Source: The Signal (Brendan Short), reporting figures from Decagon's VP of Sales. Reported, not audited."},
+  "quote": {"label": "Worth pinning above your desk", "text": "Shipping used to be the hard part; now it's distribution.", "attribution": "Kyle Poyar, Growth Unhinged"},
+  "framework": {"title": "The buying gate for any AI tool", "subtitle": "Ask them before the invoice, not after.", "footer": "The kill date is the one most teams never set.", "items": [
+    {"name": "Step change", "question": "How much does it beat the old way by?", "example": "A fraction cut or a multiple gained, not a percentage."},
+    {"name": "Owner", "question": "Who makes the team actually use it?", "example": "One name, not a department."},
+    {"name": "Window", "question": "By when will you know if it worked?", "example": "A date on the calendar, not a feeling."},
+    {"name": "Kill", "question": "What ends the renewal if adoption stalls?", "example": "A cancellation date set before the invoice, not after."}]},
+  "alts": {
+    "quote-card.png": "Quote card: Shipping used to be the hard part, now it's distribution, attributed to Kyle Poyar, Growth Unhinged",
+    "insight-card.png": "Large 42%: the cut in Decagon's time to a customer's first proof of value, per The Signal",
+    "framework.png": "Four boxes in order: Step change, Owner, Window and Kill, each with the question to ask"
+  }
+}
