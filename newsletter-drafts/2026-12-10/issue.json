@@ -3,20 +3,20 @@
   "tagline": "A weekly read for founders, GTM leaders and growth marketers.",
   "byline": "Mohammad H. Rahman",
   "date_display": "10 Dec 2026",
-  "page_title": "Denominator Test Draft",
-  "title": "Before you act on that number, ask what it actually counted",
-  "standfirst": "A look at how many of this week's go to market numbers would survive one question: what exactly did you count, and out of what?",
-  "cover_sub": "The one question that would have caught four of this week's numbers before they reached your deck.",
-  "cover_tags": "Counted / Universe / Seller / Rewrite",
-  "insight": {"label": "By the numbers", "number": "25x to 2x", "text": "The spread between the highest and lowest published \"industry standard\" connect rate claims for AI calling tools, before and after the figures were matched to one definition.", "source": "Source: GTM Tool Time, reviewing 25 AI calling vendors. Vendor-published figures, not independently audited."},
-  "quote": {"label": "Worth pinning above your desk", "text": "You are buying somebody else's definition, sight unseen.", "attribution": "Marty, GTM Tool Time, on the AI dialer category"},
-  "framework": {"title": "Four questions before a number enters your plan", "subtitle": "Ask them in writing, in order.", "footer": "The rewrite question is the one most vendors will not answer.", "items": [
-    {"name": "Counted", "question": "What exact event did they count?", "example": "A live pickup and a rep's dropdown click are not the same \"connect.\""},
-    {"name": "Universe", "question": "Counted out of what?", "example": "Every dial attempted, or only the ones that got past voicemail."},
-    {"name": "Seller", "question": "Who published it, and what do they sell?", "example": "A sponsor's figure inside a newsletter it funds."},
-    {"name": "Rewrite", "question": "Would it survive the strictest definition on offer?", "example": "One category's 25x spread fell to roughly 2x once every source counted the same way."}]},
+  "page_title": "Adoption vs Share Draft",
+  "title": "Clay has 84% adoption. Unify has 8.8%. Here's what decides it",
+  "standfirst": "A look at who actually leads the GTM tool market this quarter, by the only numbers on offer: adoption, satisfaction, job postings and this week's three competing pricing bets.",
+  "cover_sub": "Four honest ways to measure \"best,\" since no vendor publishes an audited market share number.",
+  "cover_tags": "Adoption / Satisfaction / Mindshare / Price bet",
+  "insight": {"label": "By the numbers", "number": "9.5x", "text": "Clay's adoption lead over Unify's: 84% of 225 surveyed GTM engineers use Clay, versus 8.8% for Unify, the vendor positioned for the \"all-in-one outbound\" gap respondents say they want filled.", "source": "Source: The GTM Engineering Newsletter (Alex Lindahl, reporting Garrett Wolfe's survey). Self-selected panel, reported, not audited."},
+  "quote": {"label": "Worth pinning above your desk", "text": "The data says the market is waiting.", "attribution": "Alex Lindahl, The GTM Engineering Newsletter, on the all-in-one outbound gap"},
+  "framework": {"title": "Four ways to measure \"best,\" since nobody publishes share", "subtitle": "Use all four together, not one alone.", "footer": "The price bet is the one that changes your bill the most.", "items": [
+    {"name": "Adoption", "question": "How many teams already use it?", "example": "Clay: 84% overall, 96% among agencies."},
+    {"name": "Satisfaction", "question": "Do the people using it actually like it?", "example": "Cursor and Claude Code: 70%+ adoption, least frustration."},
+    {"name": "Mindshare", "question": "Who gets named in this week's job postings?", "example": "4 of 8 open GTM engineer roles name Clay."},
+    {"name": "Price bet", "question": "Which pricing model is the vendor betting on?", "example": "Per action, per seat, or a cheaper entry tier: three different answers, one week."}]},
   "alts": {
-    "quote-card.png": "Quote card: You are buying somebody else's definition, sight unseen, attributed to Marty, GTM Tool Time",
-    "insight-card.png": "Large 25x to 2x: the spread in published connect rate claims for AI calling tools, before and after matching definitions, per GTM Tool Time",
-    "framework.png": "Four boxes in order: Counted, Universe, Seller and Rewrite, each with the question to ask"}
+    "quote-card.png": "Quote card: The data says the market is waiting, attributed to Alex Lindahl, The GTM Engineering Newsletter",
+    "insight-card.png": "Large 9.5x: Clay's adoption lead over Unify's, per The GTM Engineering Newsletter's 2026 survey of GTM engineers",
+    "framework.png": "Four boxes in order: Adoption, Satisfaction, Mindshare and Price bet, each with the question to ask"}
 }
