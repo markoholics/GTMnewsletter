@@ -1,0 +1,23 @@
+{
+  "name": "PREVIOUSLY IN GTM",
+  "tagline": "A weekly read for founders, GTM leaders and growth marketers.",
+  "byline": "Mohammad H. Rahman",
+  "date_display": "17 Dec 2026",
+  "page_title": "33 GTM Predictions 2027 Draft",
+  "title": "33 GTM predictions for 2027",
+  "standfirst": "Thirty-three named predictions from operators, agency owners and analysts, gathered from The GTM Engineer by Clay and other public, credible sources, grouped by the job each one touches.",
+  "cover_sub": "Research, trust, ownership, price, attention and headcount: six arguments about next year, from 33 named people.",
+  "cover_tags": "2027 / Predictions / Special issue",
+  "insight": {"label": "By the numbers", "number": "75%", "text": "The share of B2B purchases Forrester expects will involve some agentic AI buying activity by 2027. The post does not show the method behind the figure.", "source": "Source: Forrester, Karen Tran and Anthony McPartlin, \"Predictions 2027: B2B Go-To-Market.\" Single figure, method not shown."},
+  "quote": {"label": "Worth pinning above your desk", "text": "Your network is about to become your most valuable GTM asset.", "attribution": "Kyle Poyar, Growth Unhinged, via The GTM Engineer by Clay"},
+  "framework": {"title": "Five shifts to watch in 2027", "subtitle": "Where the 33 predictions actually cluster.", "footer": "Ownership drew the most predictions of any single theme.", "items": [
+    {"name": "Buyer AI", "question": "Can an AI verify what you claim?", "example": "75% of B2B deals, per Forrester."},
+    {"name": "Trust", "question": "Who do buyers believe instead?", "example": "Peers, private communities and named references over AI content."},
+    {"name": "Ownership", "question": "Who inside the company runs it?", "example": "RevOps and GTM engineering build their own app layer."},
+    {"name": "Pricing", "question": "Seat, usage, or hybrid?", "example": "Four analyst firms agree: hybrid, not a full switch."},
+    {"name": "Headcount", "question": "What gets cut if the AI bet fails?", "example": "Up to 25% of marketing roles, on one estimate."}]},
+  "alts": {
+    "quote-card.png": "Quote card: Your network is about to become your most valuable GTM asset, attributed to Kyle Poyar, Growth Unhinged",
+    "insight-card.png": "Large 75%: the share of B2B purchases Forrester expects to involve agentic AI buying activity by 2027",
+    "framework.png": "Five boxes in order: Buyer AI, Trust, Ownership, Pricing and Headcount, each with the 2027 question to ask"}
+}
