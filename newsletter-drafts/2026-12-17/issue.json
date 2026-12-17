@@ -1,0 +1,22 @@
+{
+  "name": "PREVIOUSLY IN GTM",
+  "tagline": "A weekly read for founders, GTM leaders and growth marketers.",
+  "byline": "Mohammad H. Rahman",
+  "date_display": "17 Dec 2026",
+  "page_title": "AI Sameness Draft",
+  "title": "AI made GTM cheap. It also made everyone sound alike",
+  "standfirst": "A blind test buried in this week's GTM newsletters shows why the fastest way to use AI in your positioning is also the surest way to disappear, and what to fund instead before next quarter locks in.",
+  "cover_sub": "The blind test that shows why your AI pitch sounds like everyone else's.",
+  "cover_tags": "Copy / Proof / Owner / Budget",
+  "insight": {"label": "By the numbers", "number": "81 of 96", "text": "blind side-by-side rounds in which AI-led homepages were picked as the most alike pair, even though each team believed its own AI pitch was the differentiator.", "source": "Source: GTM Strategist (Maja Voje), citing Chris Silvestri's blind test of six compliance software homepages. Single source, not independently audited."},
+  "quote": {"label": "Worth pinning above your desk", "text": "No one's on G2 for fun.", "attribution": "Palmer Houchins, VP and Head of Marketing at G2, via Cannonball GTM"},
+  "framework": {"title": "Four checks before the next GTM line item", "subtitle": "Ask them before you approve the spend, not after.", "footer": "The copy test is the author's own addition to this week's reading.", "items": [
+    {"name": "Copy", "question": "Could a rival's AI produce this too?", "example": "If yes, it is execution, not proof."},
+    {"name": "Proof", "question": "What could only you produce?", "example": "A review, a referral, a story only your team has."},
+    {"name": "Owner", "question": "Who is accountable for proof this quarter?", "example": "One name, with a number to hit."},
+    {"name": "Budget", "question": "Where does the next pound actually go?", "example": "Into proof before another AI seat."}]},
+  "alts": {
+    "quote-card.png": "Quote card: No one's on G2 for fun, attributed to Palmer Houchins via Cannonball GTM",
+    "insight-card.png": "Large 81 of 96: blind rounds where AI-led homepages were picked as the most alike pair, per GTM Strategist",
+    "framework.png": "Four boxes in order: Copy, Proof, Owner and Budget, each with the question to ask"}
+}
