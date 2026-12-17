@@ -6,9 +6,9 @@ Built by `tools/newsletter-design/build.py` from `issue.json`, black, white and 
 
 | File | Size | Placement | Alt text (under 125 characters) | Suggested caption |
 |---|---|---|---|---|
-| `header-cover.png` (and `header-cover-2x.png`, 2560 x 1440) | 1280 x 720 | IMAGE 1: LinkedIn article cover. Shows only PREVIOUSLY IN GTM, Mohammad H. Rahman, 17 Dec 2026 and the title | Cover: 33 GTM predictions for 2027, black type on white with a window bar | None needed on a cover. |
-| `insight-card.png` | 1200 x 628 | IMAGE 2: after the paragraph on agentic buying reaching most B2B purchases | Large 75%: the share of B2B purchases Forrester expects to involve agentic AI buying activity by 2027 | Forrester, single figure, method not shown in the public post. |
-| `quote-card.png` | 1200 x 628 | IMAGE 3: after Kyle Poyar's prediction | Quote card: Your network is about to become your most valuable GTM asset, attributed to Kyle Poyar, Growth Unhinged | Kyle Poyar, Growth Unhinged, via The GTM Engineer by Clay. |
-| `framework.png` | 1200 x 628 | IMAGE 4: after the "who owns the stack" section, before pricing | Five boxes in order: Buyer AI, Trust, Ownership, Pricing and Headcount, each with the 2027 question to ask | Five shifts to watch in 2027, distilled from all 33. |
+| `header-cover.png` (and `header-cover-2x.png`, 2560 x 1440) | 1280 x 720 | IMAGE 1: LinkedIn article cover. Shows only PREVIOUSLY IN GTM, Mohammad H. Rahman, 17 Dec 2026 and the title | Cover: Top 10 GTM Predictions for 2027, black type on white with a window bar | None needed on a cover. |
+| `insight-card.png` | 1200 x 628 | IMAGE 2: after prediction 2 (agentic buying reaching most B2B purchases) | Large 75%: the share of B2B purchases Forrester expects to involve agentic AI buying activity by 2027 | Forrester, single figure, method not shown in the public post. |
+| `quote-card.png` | 1200 x 628 | IMAGE 3: after prediction 3 (Kyle Poyar) | Quote card: Your network is about to become your most valuable GTM asset, attributed to Kyle Poyar, Growth Unhinged | Kyle Poyar, Growth Unhinged, via The GTM Engineer by Clay. |
+| `framework.png` | 1200 x 628 | IMAGE 4: after prediction 10, as a closing recap | Five boxes in order: Buyer AI, Trust, Ownership, Pricing and Headcount, each with the 2027 question to ask | Five shifts to watch in 2027, distilled from these ten predictions. |
 
 Spare, not placed: `cover.png` (1280 x 720, title and standfirst card) and `newsletter-cover.jpg` (2560 x 1440). The review page is `design-bw/newsletter-bw.html`.
